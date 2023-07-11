@@ -14,7 +14,7 @@
 
 ![create_edit_review](https://github.com/rbarbalat/Gulp/assets/124331983/2e1787c2-fd4e-4c96-b409-d1718719dfa6)
 
-![list_of_businesses](https://github.com/rbarbalat/Gulp/assets/124331983/794626b6-5497-489b-a1ce-548e59522de0)
+![list](https://github.com/rbarbalat/Gulp/assets/124331983/df381546-b34d-49fc-a99e-2a0bd6bfc8fb)
 
 ![single_business_top](https://github.com/rbarbalat/Gulp/assets/124331983/c50e7899-7134-41a0-82f7-af51d6d7784a)
 
