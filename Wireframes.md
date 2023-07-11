@@ -1,24 +1,32 @@
-![landing_middle](https://github.com/rbarbalat/Gulp/assets/124331983/2cd64e6f-5938-4ef1-a97b-274f7f6e1005)
 
-![landing_third](https://github.com/rbarbalat/Gulp/assets/124331983/b5cfd4d7-0c40-4f4b-a9ed-6d3385a647c1)
+![landing_logged_out](https://github.com/rbarbalat/Gulp/assets/124331983/6e83d00e-e17b-48c7-9201-2cc710ba5d89)
 
-![landing_bottom](https://github.com/rbarbalat/Gulp/assets/124331983/901d0b28-7e73-41e2-83b1-14d81bfab903)
+![landing_logged_in](https://github.com/rbarbalat/Gulp/assets/124331983/3cd48171-56e6-40c8-bbc2-17d8d52c25e0)
 
-![login](https://github.com/rbarbalat/Gulp/assets/124331983/2796ad6f-d2d8-4b0a-90d6-2dbe2792bc35)
+![landing_middle](https://github.com/rbarbalat/Gulp/assets/124331983/5fb599a1-aae7-4b60-8c40-9592dabd989c)
 
-![signup](https://github.com/rbarbalat/Gulp/assets/124331983/509beb92-167b-4190-ae32-0ba1c35b6b82)
+![landing_bottom](https://github.com/rbarbalat/Gulp/assets/124331983/331b670f-2c3c-4d89-a826-15971d79ee18)
+![signup](https://github.com/rbarbalat/Gulp/assets/124331983/7335a4d3-68dc-4419-8223-159733920a61)
 
-![list_of_businesses](https://github.com/rbarbalat/Gulp/assets/124331983/96d6610d-2a5c-4f48-bc00-dffc660f1965)
+![login](https://github.com/rbarbalat/Gulp/assets/124331983/61209c50-ba95-4cae-b48f-0a6d1e9e58e6)
 
-![single_business_middle](https://github.com/rbarbalat/Gulp/assets/124331983/dc986729-1bd8-4c0d-a352-0f12d39c4902)
+![my_reviews](https://github.com/rbarbalat/Gulp/assets/124331983/782dfafe-4808-4d62-a87b-d6a9258629c2)
 
-![single_business_review_pics](https://github.com/rbarbalat/Gulp/assets/124331983/c5139ed6-30b6-4df6-ad07-eb838048bbe2)
+![create_edit_review](https://github.com/rbarbalat/Gulp/assets/124331983/2e1787c2-fd4e-4c96-b409-d1718719dfa6)
 
-![all_reviews_by_user](https://github.com/rbarbalat/Gulp/assets/124331983/49670637-cefa-46e6-89ec-36a62299e9d3)
+![list_of_businesses](https://github.com/rbarbalat/Gulp/assets/124331983/794626b6-5497-489b-a1ce-548e59522de0)
 
-![create_review](https://github.com/rbarbalat/Gulp/assets/124331983/85bde4ad-08e0-458b-a86f-2ad17be7d716)
+![single_business_top](https://github.com/rbarbalat/Gulp/assets/124331983/c50e7899-7134-41a0-82f7-af51d6d7784a)
 
-![edit_review](https://github.com/rbarbalat/Gulp/assets/124331983/02fa3c59-8d0d-4c26-8cc8-311255f8514a)
+![single_business](https://github.com/rbarbalat/Gulp/assets/124331983/1d8fbb25-e6c3-46a0-8d4d-cc563fd7e3a1)
+
+![review_pictures](https://github.com/rbarbalat/Gulp/assets/124331983/5971a9e5-023a-45e1-bab1-f52225487d91)
+
+
+
+
+
+
 
 
 
