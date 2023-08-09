@@ -1,1 +1,1 @@
-![db_diagram](https://github.com/rbarbalat/Gulp/assets/124331983/aed44b7f-21d3-48ba-809d-8c3f31139e87)
+![gulp_database](https://github.com/rbarbalat/Gulp/assets/124331983/5df3552e-4bbb-4f37-bf74-56eacb5ee5c8)
