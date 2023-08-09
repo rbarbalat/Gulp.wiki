@@ -1,6 +1,6 @@
 # MVP Feature List
 
-<p>Yelp is a site that connects local businesses to existing and potential customers </p>
+<p>Gulp is a site that connects local businesses to existing and potential customers </p>
 
 ## Account creation, log in, log out and demo log in.
 
@@ -12,7 +12,7 @@
 
 ## Businesses
 
-* Logged in useres can create businesses with pictures.
+* Logged in users can create businesses with pictures.
 * Logged in users can edit and delete their own businesses.
 * All users can view other user's businesses.
 * Business listings must include a preview picture and can optionally have more pictures.
@@ -29,7 +29,7 @@
 
 * Logged in business owners can respond to individual reviews.
 * Logged in business owners can edit and delete their responses.
-* Logged in and logged out viewers can view respones to reviews.
+* Logged in and logged out viewers can view responses to reviews.
 
 ## Direct Messages
 
